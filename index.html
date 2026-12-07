@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Espacio RS - Estética integral | Boedo / Almagro, CABA</title>
+<meta name="description" content="Tratamientos faciales y corporales, depilación y masajes en Boedo / Almagro. Reservá tu turno por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#2E2230;
+  --ink-soft:#6B5B6E;
+  --blush:#F6E9E6;
+  --paper:#FFFBF9;
+  --rose:#A8566A;
+  --rose-dark:#873F52;
+  --sage:#7E8F7A;
+  --line:#EBD8D4;
+  --serif:'Gloock',Georgia,'Times New Roman',serif;
+  --sans:'Figtree',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.6;-webkit-text-size-adjust:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+.wrap{width:min(1080px,92%);margin-inline:auto}
+
+/* Header */
+header{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.head{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 0;flex-wrap:wrap}
+.brand strong{font-family:var(--serif);font-size:1.25rem;font-weight:400;display:block;line-height:1.2}
+.brand span{font-size:.85rem;color:var(--ink-soft)}
+.estado{display:inline-flex;align-items:center;gap:8px;font-size:.85rem;font-weight:600;padding:6px 12px;border-radius:999px;background:var(--blush)}
+.estado i{width:9px;height:9px;border-radius:50%;background:#999;display:inline-block}
+.estado.abierto i{background:#2E9E5B}
+.estado.cerrado i{background:#C0492F}
+
+/* Hero */
+.hero{background:var(--blush);padding:64px 0 72px;overflow:hidden}
+.hero .wrap{display:grid;gap:36px;align-items:center}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.2rem,7.5vw,4rem);line-height:1.08;letter-spacing:-.01em;max-width:15ch}
+.hero p{margin-top:18px;max-width:46ch;color:var(--ink-soft);font-size:1.08rem}
+.acciones{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:10px;font-size:1rem;transition:background .2s,transform .2s;text-align:center}
+.btn-wa{background:#128C7E;color:#fff}
+.btn-wa:hover{background:#0d6f64}
+.btn-ghost{border:2px solid var(--ink);color:var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:#fff}
+.hero-art{display:none}
+@media(min-width:820px){
+  .hero .wrap{grid-template-columns:1.25fr .75fr}
+  .hero-art{display:block}
+}
+.arco{aspect-ratio:3/4;max-width:300px;margin-left:auto;border-radius:150px 150px 14px 14px;background:linear-gradient(170deg,var(--rose) 0%,#C98A97 55%,var(--sage) 100%);position:relative}
+.arco::after{content:"RS";position:absolute;inset:auto 0 22px 0;text-align:center;font-family:var(--serif);font-size:3.2rem;color:#fff;opacity:.92}
+
+/* Secciones */
+section{padding:68px 0}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(1.8rem,5vw,2.6rem);line-height:1.15;margin-bottom:10px}
+.sub{color:var(--ink-soft);max-width:52ch;margin-bottom:34px}
+
+/* Servicios */
+.servicios{display:grid;gap:0;border-top:1px solid var(--line)}
+.servicio{display:grid;gap:6px;padding:26px 0;border-bottom:1px solid var(--line)}
+.servicio h3{font-family:var(--serif);font-weight:400;font-size:1.45rem;line-height:1.2}
+.servicio p{color:var(--ink-soft);max-width:60ch}
+.servicio a{font-weight:700;color:var(--rose-dark);text-decoration:none;margin-top:4px;justify-self:start}
+.servicio a:hover{text-decoration:underline}
+@media(min-width:760px){
+  .servicio{grid-template-columns:1fr 1.2fr auto;align-items:center;gap:28px}
+  .servicio a{margin:0}
+}
+
+/* Confianza */
+.confianza{background:var(--ink);color:#fff}
+.confianza .sub{color:#D9C9D8}
+.nota{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:30px}
+.nota b{font-family:var(--serif);font-weight:400;font-size:3.4rem;line-height:1}
+.nota .st{color:#F2C46B;font-size:1.3rem;letter-spacing:2px}
+.nota small{color:#D9C9D8;font-size:.95rem}
+.resenas{display:grid;gap:18px}
+@media(min-width:760px){.resenas{grid-template-columns:1fr 1fr}}
+.resena{border-left:3px solid var(--rose);padding:4px 0 4px 18px}
+.resena .st{color:#F2C46B;letter-spacing:2px}
+.resena p{margin:8px 0;font-size:1.05rem}
+.resena cite{font-style:normal;color:#D9C9D8;font-size:.92rem}
+.confianza .btn-ghost{border-color:#fff;color:#fff;margin-top:30px}
+.confianza .btn-ghost:hover{background:#fff;color:var(--ink)}
+
+/* Consultas */
+.consultas .wrap{display:grid;gap:34px}
+@media(min-width:820px){.consultas .wrap{grid-template-columns:1fr 1fr;align-items:start}}
+.pedido-box h3{font-family:var(--serif);font-weight:400;font-size:1.5rem;margin-bottom:6px}
+.pedido-box input,.pedido-box select{font:inherit}
+
+/* Footer */
+footer{background:var(--blush);padding:44px 0 30px;border-top:1px solid var(--line)}
+.foot{display:grid;gap:22px}
+@media(min-width:760px){.foot{grid-template-columns:1.2fr 1fr 1fr}}
+footer h4{font-family:var(--serif);font-weight:400;font-size:1.15rem;margin-bottom:6px}
+footer p,footer a{color:var(--ink-soft);font-size:.95rem}
+footer a{display:block;margin-bottom:4px}
+.copy{margin-top:28px;padding-top:16px;border-top:1px solid var(--line);font-size:.85rem;color:var(--ink-soft)}
+
+/* Botón flotante */
+.flota{position:fixed;right:16px;bottom:16px;z-index:30;background:#25D366;color:#fff;text-decoration:none;font-weight:700;padding:13px 18px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.2)}
+
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap head">
+    <div class="brand">
+      <strong id="hNombre">Espacio RS - Estética integral</strong>
+      <span id="hDireccion">Boedo / Almagro, CABA</span>
+    </div>
+    <div class="estado" id="estado" role="status"><i></i><span id="estadoTxt">Verificando horario…</span></div>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Tu piel y tu bienestar, en buenas manos</h1>
+        <p>Tratamientos faciales y corporales, depilación y masajes con aparatología avanzada y atención personalizada en Boedo / Almagro.</p>
+        <div class="acciones">
+          <a class="btn btn-wa" href="https://wa.me/c/5491153163050" target="_blank" rel="noopener">📖 Ver catálogo en WhatsApp</a>
+          <a class="btn btn-ghost" href="#consultas">Reservar turno</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="arco"></div></div>
+    </div>
+  </div>
+
+  <section id="servicios">
+    <div class="wrap">
+      <h2>Nuestros servicios</h2>
+      <p class="sub">Todos los turnos son programados. Escribinos y armamos el plan que mejor se adapte a vos.</p>
+      <div class="servicios" id="gridServicios"></div>
+    </div>
+  </section>
+
+  <section class="confianza" id="confianza">
+    <div class="wrap">
+      <h2>Lo que dicen nuestras clientas</h2>
+      <p class="sub">Calificación real en Google Maps.</p>
+      <div class="nota">
+        <b>4.6</b>
+        <span class="st" aria-label="4.6 de 5 estrellas">★★★★★</span>
+        <small>en Google Maps</small>
+      </div>
+      <div class="resenas" id="gridResenas"></div>
+      <a class="btn btn-ghost" id="linkMaps" href="#" target="_blank" rel="noopener">Ver en Google Maps</a>
+    </div>
+  </section>
+
+  <section class="consultas" id="consultas">
+    <div class="wrap">
+      <div>
+        <h2>Reservá tu turno</h2>
+        <p class="sub">Contanos qué te interesa y te respondemos por WhatsApp para coordinar día y horario, de lunes a sábados.</p>
+      </div>
+
+<div class="pedido-box" style="padding: 20px; background: #fff; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.05);">
+  <h3>Reservá tu turno o consultá servicios</h3>
+  <p style="color: #666; font-size: 0.9rem; margin-bottom: 15px;">Explorá nuestro catálogo de tratamientos en WhatsApp o consultanos directamente.</p>
+  
+  <a href="https://wa.me/c/5491153163050" target="_blank" style="display: block; text-align: center; width: 100%; background: #128C7E; color: white; text-decoration: none; padding: 12px; border-radius: 8px; font-weight: bold; margin-bottom: 18px; font-size: 1rem;">
+    📖 Ver Catálogo de Servicios en WhatsApp
+  </a>
+
+  <div style="margin-bottom: 12px;">
+    <input type="text" id="nombreCliente" placeholder="Tu nombre" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 8px;">
+  </div>
+  
+  <div style="margin-bottom: 12px;">
+    <select id="productoInteres" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 8px;">
+      <option value="Tratamientos Faciales y Corporales">Tratamientos Faciales y Corporales</option>
+      <option value="Depilacion / Estetica">Depilación / Estética</option>
+      <option value="Masajes y Relax">Masajes y Relax</option>
+      <option value="Consultar por otro servicio">Consultar por otro servicio</option>
+    </select>
+  </div>
+
+  <button onclick="enviarWhatsApp()" style="width: 100%; background: #25D366; color: white; border: none; padding: 12px; border-radius: 8px; font-weight: bold; cursor: pointer; font-size: 1rem;">
+    📲 Consultar turno por WhatsApp
+  </button>
+</div>
+
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <h4 id="fNombre">Espacio RS - Estética integral</h4>
+        <p>Cuidado de la piel, depilación y relax en un espacio cálido y profesional.</p>
+      </div>
+      <div>
+        <h4>Visitanos</h4>
+        <p id="fDireccion">Boedo / Almagro, CABA</p>
+        <p id="fHorarios"></p>
+        <a id="fMaps" href="#" target="_blank" rel="noopener">Cómo llegar</a>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <a id="fWa" href="#" target="_blank" rel="noopener">WhatsApp: +54 9 11 5316-3050</a>
+        <a href="https://wa.me/c/5491153163050" target="_blank" rel="noopener">Catálogo de servicios</a>
+      </div>
+    </div>
+    <p class="copy">© <span id="anio"></span> Espacio RS - Estética integral. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<a class="flota" id="flota" href="https://wa.me/c/5491153163050" target="_blank" rel="noopener" aria-label="Abrir catálogo en WhatsApp">💬 Catálogo</a>
+
+<script>
+const CONFIG = {
+  nombreLocal: "Espacio RS - Estética integral",
+  direccion: "Boedo / Almagro, CABA",
+  whatsapp: "5491153163050",
+  catalogoWhatsAppUrl: "https://wa.me/c/5491153163050",
+  horarios: {
+    texto: "Lunes a Sábados (Turnos programados)",
+    apertura: 10,
+    cierre: 20
+  },
+  mapsUrl: "https://www.google.com/maps/place//data=!4m2!3m1!19sEspacioRS",
+  productos: [
+    { id: "tratamientos", nombre: "Tratamientos Faciales y Corporales", desc: "Tecnología avanzada y aparatología para el cuidado y bienestar de tu piel." },
+    { id: "depilacion", nombre: "Depilación Definitiva / Estética", desc: "Sesiones personalizadas con resultados duraderos y profesionales." },
+    { id: "masajes", nombre: "Masajes y Relax", desc: "Espacios de desconexión y armonía para renovar energías." }
+  ],
+  resenasReales: [
+    {
+      autor: "Clienta verificada",
+      estrellas: "★★★★★",
+      texto: "Excelente profesional sin duda encontré mi estética. Súper recomendadas y la atención es un 10."
+    },
+    {
+      autor: "Valeria M.",
+      estrellas: "★★★★★",
+      texto: "Hermoso lugar, muy cálido y la aparatología excelente. Te asesoran en todo momento."
+    }
+  ]
+};
+
+function enviarWhatsApp() {
+  const nombre = document.getElementById('nombreCliente').value || 'Cliente';
+  const producto = document.getElementById('productoInteres').value;
+  const mensaje = `Hola! Soy ${nombre}. Vi su web y me interesa consultar por el servicio de: ${producto}.`;
+  const url = `https://api.whatsapp.com/send?phone=${CONFIG.whatsapp}&text=` + encodeURIComponent(mensaje);
+  window.open(url, '_blank');
+}
+
+(function () {
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+  // Datos básicos
+  document.getElementById('hNombre').textContent = CONFIG.nombreLocal;
+  document.getElementById('hDireccion').textContent = CONFIG.direccion;
+  document.getElementById('fNombre').textContent = CONFIG.nombreLocal;
+  document.getElementById('fDireccion').textContent = CONFIG.direccion;
+  document.getElementById('fHorarios').textContent = CONFIG.horarios.texto + ", de " + CONFIG.horarios.apertura + " a " + CONFIG.horarios.cierre + " h";
+  document.getElementById('fMaps').href = CONFIG.mapsUrl;
+  document.getElementById('linkMaps').href = CONFIG.mapsUrl;
+  document.getElementById('fWa').href = "https://api.whatsapp.com/send?phone=" + CONFIG.whatsapp;
+  document.getElementById('anio').textContent = new Date().getFullYear();
+
+  // Servicios
+  document.getElementById('gridServicios').innerHTML = CONFIG.productos.map(p =>
+    `<article class="servicio" id="${esc(p.id)}">
+       <h3>${esc(p.nombre)}</h3>
+       <p>${esc(p.desc)}</p>
+       <a href="#consultas">Consultar turno</a>
+     </article>`).join('');
+
+  // Reseñas
+  document.getElementById('gridResenas').innerHTML = CONFIG.resenasReales.map(r =>
+    `<blockquote class="resena">
+       <span class="st">${esc(r.estrellas)}</span>
+       <p>“${esc(r.texto)}”</p>
+       <cite>${esc(r.autor)}</cite>
+     </blockquote>`).join('');
+
+  // Estado abierto/cerrado (hora de Buenos Aires, lunes a sábados)
+  function estadoActual() {
+    const partes = new Intl.DateTimeFormat('en-US', {
+      timeZone: 'America/Argentina/Buenos_Aires',
+      weekday: 'short', hour: 'numeric', minute: 'numeric', hour12: false
+    }).formatToParts(new Date());
+    const dia = partes.find(p => p.type === 'weekday').value;
+    let hora = parseInt(partes.find(p => p.type === 'hour').value, 10) % 24;
+    const min = parseInt(partes.find(p => p.type === 'minute').value, 10);
+    const h = hora + min / 60;
+    return dia !== 'Sun' && h >= CONFIG.horarios.apertura && h < CONFIG.horarios.cierre;
+  }
+  function pintarEstado() {
+    const el = document.getElementById('estado');
+    const abierto = estadoActual();
+    el.className = 'estado ' + (abierto ? 'abierto' : 'cerrado');
+    document.getElementById('estadoTxt').textContent = abierto
+      ? 'Abierto ahora · hasta las ' + CONFIG.horarios.cierre + ' h'
+      : 'Cerrado ahora · Lun a Sáb ' + CONFIG.horarios.apertura + ' a ' + CONFIG.horarios.cierre + ' h';
+  }
+  pintarEstado();
+  setInterval(pintarEstado, 60000);
+})();
+</script>
+</body>
+</html>
